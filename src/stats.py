@@ -24,3 +24,11 @@ def mode(values):
         counts[value] = counts.get(value, 0) + 1
     highest = max(counts.values())
     return min(value for value, count in counts.items() if count == highest)
+
+
+def stdev(values):
+    if not values:
+        raise ValueError("stdev of empty list")
+
+    avg = sum(values) / len(values)
+    return (sum((x - avg) ** 2 for x in values) / len(values)) ** 0.5
