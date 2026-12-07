@@ -16,3 +16,7 @@ Returns the median of the numbers in `values`, after sorting them. Calling `medi
 ### `mode(values)`
 
 Returns the most common value in `values`. When several values tie for the highest count, the smallest such value is returned. Calling `mode(values)` with an empty list raises a `ValueError`.
+
+### `stdev(values)`
+
+Returns the population standard deviation of `values`. Calling `stdev(values)` with an empty list raises a `ValueError`.
